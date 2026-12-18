@@ -178,40 +178,37 @@
   resolved "https://registry.yarnpkg.com/@humanwhocodes/object-schema/-/object-schema-2.0.3.tgz#4a2868d75d6d6963e423bcf90b7fd1be343409d3"
   integrity sha512-93zYdMES/c1D69yZiKDBj0V24vqNzB/koF26KPaagAfd3P/4gUlh3Dys5ogAK+Exi9QyzlD8x/08Zt7wIKcDcA==
 
-"@microsoft/applicationinsights-analytics-js@3.3.8":
-  version "3.3.8"
-  resolved "https://registry.yarnpkg.com/@microsoft/applicationinsights-analytics-js/-/applicationinsights-analytics-js-3.3.8.tgz#6759b55b65f48434add060b7ddd9ed1c38c2a3c7"
-  integrity sha512-WkgHUBkmJMRu+ThG8mj0qdnjp+0G7kkB64tMa6PH3tWsN9qBnGSEDCSl4YSOJAq2htxHnDdtyQGf3RdL4f/kKQ==
+"@microsoft/applicationinsights-analytics-js@3.4.8":
+  version "3.4.8"
+  resolved "https://registry.yarnpkg.com/@microsoft/applicationinsights-analytics-js/-/applicationinsights-analytics-js-3.4.8.tgz#4260d29719cff182425442fd3e51e62d25db89dc"
+  integrity sha512-tOfWxQjAKzdSEkDEq1BUbX+EqVTkuQ0IwEh4V+GCCtdJK+o1ftS/fUkMpCfWwhlcNE7SwV+J+SFr2xcJL779gg==
   dependencies:
-    "@microsoft/applicationinsights-common" "3.3.8"
-    "@microsoft/applicationinsights-core-js" "3.3.8"
+    "@microsoft/applicationinsights-core-js" "3.4.8"
     "@microsoft/applicationinsights-shims" "3.0.1"
     "@microsoft/dynamicproto-js" "^2.0.3"
-    "@nevware21/ts-utils" ">= 0.11.8 < 2.x"
+    "@nevware21/ts-utils" ">= 0.14.0 < 2.x"
 
-"@microsoft/applicationinsights-cfgsync-js@3.3.8":
-  version "3.3.8"
-  resolved "https://registry.yarnpkg.com/@microsoft/applicationinsights-cfgsync-js/-/applicationinsights-cfgsync-js-3.3.8.tgz#4188753e28eba88cde10ba7575dad6a84362a1a3"
-  integrity sha512-FvieqbQS03LpknyAOXdymkx0bXmstd6qAIcBh/UUdPs5pjC3VFU6PiuQ9+yl7mrMW3iK2Ylhw9+Mj14LP1mIQw==
+"@microsoft/applicationinsights-cfgsync-js@3.4.8":
+  version "3.4.8"
+  resolved "https://registry.yarnpkg.com/@microsoft/applicationinsights-cfgsync-js/-/applicationinsights-cfgsync-js-3.4.8.tgz#a85b992837161b72d3017ecbc1daa740799376be"
+  integrity sha512-20TNuCPynMUGtj7mQfstfv07tBqPFUJqslgAKl6aoKFbqtJ8x5ufoCu1X8rk35R/QD5zAgCmqV+8mT2CXi2sHA==
   dependencies:
-    "@microsoft/applicationinsights-common" "3.3.8"
-    "@microsoft/applicationinsights-core-js" "3.3.8"
+    "@microsoft/applicationinsights-core-js" "3.4.8"
     "@microsoft/applicationinsights-shims" "3.0.1"
     "@microsoft/dynamicproto-js" "^2.0.3"
-    "@nevware21/ts-async" ">= 0.5.4 < 2.x"
-    "@nevware21/ts-utils" ">= 0.11.8 < 2.x"
+    "@nevware21/ts-async" ">= 0.5.5 < 0.6.0"
+    "@nevware21/ts-utils" ">= 0.14.0 < 2.x"
 
-"@microsoft/applicationinsights-channel-js@3.3.8":
-  version "3.3.8"
-  resolved "https://registry.yarnpkg.com/@microsoft/applicationinsights-channel-js/-/applicationinsights-channel-js-3.3.8.tgz#06d2e0de33d03237ee2685af4f40767f374c7065"
-  integrity sha512-uj60YhHTxcHLjLUHRPe2Y9VVdDOcam4/pdBBCbJ6/hkBWh6KZznnM3vb6JRbBVwD69Iq6tdGNWJRSCWNpZhLaA==
+"@microsoft/applicationinsights-channel-js@3.4.8":
+  version "3.4.8"
+  resolved "https://registry.yarnpkg.com/@microsoft/applicationinsights-channel-js/-/applicationinsights-channel-js-3.4.8.tgz#69863301661edfc0eee756460321de703368c3e0"
+  integrity sha512-qwIGHSMj+tOdx2dV6OjDRmH24FiJmOzwg98jS+re7O861wdeSmIOEJnsLHBKN8wljiY22uC0QfnYbBtX30kygw==
   dependencies:
-    "@microsoft/applicationinsights-common" "3.3.8"
-    "@microsoft/applicationinsights-core-js" "3.3.8"
+    "@microsoft/applicationinsights-core-js" "3.4.8"
     "@microsoft/applicationinsights-shims" "3.0.1"
     "@microsoft/dynamicproto-js" "^2.0.3"
-    "@nevware21/ts-async" ">= 0.5.4 < 2.x"
-    "@nevware21/ts-utils" ">= 0.11.8 < 2.x"
+    "@nevware21/ts-async" ">= 0.5.5 < 0.6.0"
+    "@nevware21/ts-utils" ">= 0.14.0 < 2.x"
 
 "@microsoft/applicationinsights-clickanalytics-js@^3.2.1":
   version "3.3.8"
@@ -245,17 +242,37 @@
     "@nevware21/ts-async" ">= 0.5.4 < 2.x"
     "@nevware21/ts-utils" ">= 0.11.8 < 2.x"
 
-"@microsoft/applicationinsights-dependencies-js@3.3.8":
-  version "3.3.8"
-  resolved "https://registry.yarnpkg.com/@microsoft/applicationinsights-dependencies-js/-/applicationinsights-dependencies-js-3.3.8.tgz#188f62ad5e19149b2f37c166890e10bfc260428d"
-  integrity sha512-D075eH51Id87DnrXCihOjLIhXuuL1NjqFgA5rcWkm28yPSjGZARSaURa8Su3g0lqVnQ0FnE+MqYRC7Crn0fjxg==
+"@microsoft/applicationinsights-core-js@3.4.8":
+  version "3.4.8"
+  resolved "https://registry.yarnpkg.com/@microsoft/applicationinsights-core-js/-/applicationinsights-core-js-3.4.8.tgz#ee57e9dd78b9043a4a024d8cc6ebabe227d5162b"
+  integrity sha512-KHNBW44+1GfYPmouQQiZWgf2k7gWGuheSu99HbrAorTjmHQHPzt5OMZpz873fvxCLQArVKvUZUpH9HlBx1gmFQ==
   dependencies:
-    "@microsoft/applicationinsights-common" "3.3.8"
-    "@microsoft/applicationinsights-core-js" "3.3.8"
     "@microsoft/applicationinsights-shims" "3.0.1"
     "@microsoft/dynamicproto-js" "^2.0.3"
-    "@nevware21/ts-async" ">= 0.5.4 < 2.x"
-    "@nevware21/ts-utils" ">= 0.11.8 < 2.x"
+    "@nevware21/ts-async" ">= 0.5.5 < 0.6.0"
+    "@nevware21/ts-utils" ">= 0.14.0 < 2.x"
+
+"@microsoft/applicationinsights-dependencies-js@3.4.8":
+  version "3.4.8"
+  resolved "https://registry.yarnpkg.com/@microsoft/applicationinsights-dependencies-js/-/applicationinsights-dependencies-js-3.4.8.tgz#92c8b584081d079a4b83f8b845c43524a47704c5"
+  integrity sha512-4lOOwCPBagufT9eduUDU4SA2NuMYoFOlc0ZxeGBiSXveD2WpDYd+CZKiVrrEBJSllEMVS/uj01nheCguvj/3Ag==
+  dependencies:
+    "@microsoft/applicationinsights-core-js" "3.4.8"
+    "@microsoft/applicationinsights-shims" "3.0.1"
+    "@microsoft/dynamicproto-js" "^2.0.3"
+    "@nevware21/ts-async" ">= 0.5.5 < 0.6.0"
+    "@nevware21/ts-utils" ">= 0.14.0 < 2.x"
+
+"@microsoft/applicationinsights-osplugin-js@3.4.8":
+  version "3.4.8"
+  resolved "https://registry.yarnpkg.com/@microsoft/applicationinsights-osplugin-js/-/applicationinsights-osplugin-js-3.4.8.tgz#5977337cea2443810cbfa9d5d261a5b0eb30c847"
+  integrity sha512-9aA7PKhcnKtpPGbXW3sb67nAZomnHnzPTrCtbwQqpzcBZb2OJIaae886PiQK1p43/ebDmUs+o7qss75FeBPQ8A==
+  dependencies:
+    "@microsoft/applicationinsights-core-js" "3.4.8"
+    "@microsoft/applicationinsights-shims" "3.0.1"
+    "@microsoft/dynamicproto-js" "^2.0.3"
+    "@nevware21/ts-async" ">= 0.5.5 < 0.6.0"
+    "@nevware21/ts-utils" ">= 0.14.0 < 2.x"
 
 "@microsoft/applicationinsights-properties-js@3.3.8":
   version "3.3.8"
@@ -268,6 +285,16 @@
     "@microsoft/dynamicproto-js" "^2.0.3"
     "@nevware21/ts-utils" ">= 0.11.8 < 2.x"
 
+"@microsoft/applicationinsights-properties-js@3.4.8":
+  version "3.4.8"
+  resolved "https://registry.yarnpkg.com/@microsoft/applicationinsights-properties-js/-/applicationinsights-properties-js-3.4.8.tgz#0e8733ad69ab5333cd07e363ccbe16cb6bd4353b"
+  integrity sha512-oauoSInm8tQFg6zORPZzei0+CVynIwe+ti5kZUX5VXjFArgV8BHYifq4fH+rDDKV99rsqzq3/+spWM8Ay+6Msg==
+  dependencies:
+    "@microsoft/applicationinsights-core-js" "3.4.8"
+    "@microsoft/applicationinsights-shims" "3.0.1"
+    "@microsoft/dynamicproto-js" "^2.0.3"
+    "@nevware21/ts-utils" ">= 0.14.0 < 2.x"
+
 "@microsoft/applicationinsights-shims@3.0.1":
   version "3.0.1"
   resolved "https://registry.yarnpkg.com/@microsoft/applicationinsights-shims/-/applicationinsights-shims-3.0.1.tgz#3865b73ace8405b9c4618cc5c571f2fe3876f06f"
@@ -276,28 +303,28 @@
     "@nevware21/ts-utils" ">= 0.9.4 < 2.x"
 
 "@microsoft/applicationinsights-web@^3.2.1":
-  version "3.3.8"
-  resolved "https://registry.yarnpkg.com/@microsoft/applicationinsights-web/-/applicationinsights-web-3.3.8.tgz#3bfbd9d5c25cabfac9180ca3c02e7041f5685d08"
-  integrity sha512-f8vRKl2yS/u2oc8C44eqzW/gWubQimGLzPxQZO1vcT94eE7xYpD4KI+xcYyj6WmlgcLbgPCwAb/W5MrYONKW6Q==
+  version "3.4.8"
+  resolved "https://registry.yarnpkg.com/@microsoft/applicationinsights-web/-/applicationinsights-web-3.4.8.tgz#a7b7d436ea3b9873cb7ba41123b5a33d1e9a6935"
+  integrity sha512-tokdSSaGrcW4SZE5a1/sOrxvWdCs83jaZOUY17U/q35RtafkWhG1SOKr8Pj733aqa6uz2jb2wQ6SkFRHtu1VPQ==
   dependencies:
-    "@microsoft/applicationinsights-analytics-js" "3.3.8"
-    "@microsoft/applicationinsights-cfgsync-js" "3.3.8"
-    "@microsoft/applicationinsights-channel-js" "3.3.8"
-    "@microsoft/applicationinsights-common" "3.3.8"
-    "@microsoft/applicationinsights-core-js" "3.3.8"
-    "@microsoft/applicationinsights-dependencies-js" "3.3.8"
-    "@microsoft/applicationinsights-properties-js" "3.3.8"
+    "@microsoft/applicationinsights-analytics-js" "3.4.8"
+    "@microsoft/applicationinsights-cfgsync-js" "3.4.8"
+    "@microsoft/applicationinsights-channel-js" "3.4.8"
+    "@microsoft/applicationinsights-core-js" "3.4.8"
+    "@microsoft/applicationinsights-dependencies-js" "3.4.8"
+    "@microsoft/applicationinsights-osplugin-js" "3.4.8"
+    "@microsoft/applicationinsights-properties-js" "3.4.8"
     "@microsoft/applicationinsights-shims" "3.0.1"
     "@microsoft/dynamicproto-js" "^2.0.3"
-    "@nevware21/ts-async" ">= 0.5.4 < 2.x"
-    "@nevware21/ts-utils" ">= 0.11.8 < 2.x"
+    "@nevware21/ts-async" ">= 0.5.5 < 0.6.0"
+    "@nevware21/ts-utils" ">= 0.14.0 < 2.x"
 
 "@microsoft/dynamicproto-js@^2.0.3":
-  version "2.0.3"
-  resolved "https://registry.yarnpkg.com/@microsoft/dynamicproto-js/-/dynamicproto-js-2.0.3.tgz#ae2b408061e3ff01a97078429fc768331e239256"
-  integrity sha512-JTWTU80rMy3mdxOjjpaiDQsTLZ6YSGGqsjURsY6AUQtIj0udlF/jYmhdLZu8693ZIC0T1IwYnFa0+QeiMnziBA==
+  version "2.0.5"
+  resolved "https://registry.yarnpkg.com/@microsoft/dynamicproto-js/-/dynamicproto-js-2.0.5.tgz#f4d08b0b06c570d69ead7cd2abaf414025084c67"
+  integrity sha512-V+Zr7PDKIEaItVwF/OyWQlKeugNRYg7KJJ+RhEIL2FMW6NlG8FN2l4XA9Z42hNtsjwJFlcUiF38pmM/AaXsF7g==
   dependencies:
-    "@nevware21/ts-utils" ">= 0.10.4 < 2.x"
+    "@nevware21/ts-utils" ">= 0.14.0 < 2.x"
 
 "@ministryofjustice/frontend@^1.8.0":
   version "1.8.1"
@@ -314,10 +341,22 @@
   dependencies:
     "@nevware21/ts-utils" ">= 0.11.6 < 2.x"
 
-"@nevware21/ts-utils@>= 0.10.4 < 2.x", "@nevware21/ts-utils@>= 0.11.6 < 2.x", "@nevware21/ts-utils@>= 0.11.8 < 2.x", "@nevware21/ts-utils@>= 0.9.4 < 2.x":
+"@nevware21/ts-async@>= 0.5.5 < 0.6.0":
+  version "0.5.5"
+  resolved "https://registry.yarnpkg.com/@nevware21/ts-async/-/ts-async-0.5.5.tgz#509648e3c3c3aa9ab613c00c71eee4fe9bd8a3c3"
+  integrity sha512-vwqaL05iJPjLeh5igPi8MeeAu10i+Aq7xko1fbo9F5Si6MnVN5505qaV7AhSdk5MCBJVT/UYMk3kgInNjDb4Ig==
+  dependencies:
+    "@nevware21/ts-utils" ">= 0.12.2 < 2.x"
+
+"@nevware21/ts-utils@>= 0.11.6 < 2.x", "@nevware21/ts-utils@>= 0.11.8 < 2.x":
   version "0.12.5"
   resolved "https://registry.yarnpkg.com/@nevware21/ts-utils/-/ts-utils-0.12.5.tgz#fe33c10d11ae8b724ccaaa31d2d0109d18601da6"
   integrity sha512-JPQZWPKQJjj7kAftdEZL0XDFfbMgXCGiUAZe0d7EhLC3QlXTlZdSckGqqRIQ2QNl0VTEZyZUvRBw6Ednw089Fw==
+
+"@nevware21/ts-utils@>= 0.12.2 < 2.x", "@nevware21/ts-utils@>= 0.14.0 < 2.x", "@nevware21/ts-utils@>= 0.9.4 < 2.x":
+  version "0.21.1"
+  resolved "https://registry.yarnpkg.com/@nevware21/ts-utils/-/ts-utils-0.21.1.tgz#b2c9747a2b23731826041804d239b784a2fd7962"
+  integrity sha512-9wy36KbPKQTWVhc2bk36IY6bESnCMvz9XprCcH3jRQ4UpuGn83zOe2tCUakJsbhwLOzdQ4KljrdzQELUcX1cMw==
 
 "@nodelib/fs.scandir@2.1.5":
   version "2.1.5"
