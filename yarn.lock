@@ -214,16 +214,15 @@
     "@nevware21/ts-utils" ">= 0.11.8 < 2.x"
 
 "@microsoft/applicationinsights-clickanalytics-js@^3.2.1":
-  version "3.3.8"
-  resolved "https://registry.yarnpkg.com/@microsoft/applicationinsights-clickanalytics-js/-/applicationinsights-clickanalytics-js-3.3.8.tgz#74c839d9533dcddcb2af50cbcef840348420847f"
-  integrity sha512-0GZOCcavobOZ1pXdGtF9c4oLw6CprcIgSLFuFx5FmJ/iWztVX9NoGw4fD8pBVvfyeINYgEvcKLSoxi37E3tlAQ==
+  version "3.4.8"
+  resolved "https://registry.yarnpkg.com/@microsoft/applicationinsights-clickanalytics-js/-/applicationinsights-clickanalytics-js-3.4.8.tgz#38f37b50000cd49edcb182659d9996bc9c41f691"
+  integrity sha512-lnRyZA8VXIOw84IVW2JAiQgmvgyTbRTdwJW2dbp5guiSoiCBf1AbKsD1HsKsO94mRJjLAEZRMpOdlZoyZBHXCw==
   dependencies:
-    "@microsoft/applicationinsights-common" "3.3.8"
-    "@microsoft/applicationinsights-core-js" "3.3.8"
-    "@microsoft/applicationinsights-properties-js" "3.3.8"
+    "@microsoft/applicationinsights-core-js" "3.4.8"
+    "@microsoft/applicationinsights-properties-js" "3.4.8"
     "@microsoft/applicationinsights-shims" "3.0.1"
     "@microsoft/dynamicproto-js" "^2.0.3"
-    "@nevware21/ts-utils" ">= 0.11.8 < 2.x"
+    "@nevware21/ts-utils" ">= 0.14.0 < 2.x"
 
 "@microsoft/applicationinsights-common@3.3.8":
   version "3.3.8"
@@ -244,6 +243,16 @@
     "@microsoft/dynamicproto-js" "^2.0.3"
     "@nevware21/ts-async" ">= 0.5.4 < 2.x"
     "@nevware21/ts-utils" ">= 0.11.8 < 2.x"
+
+"@microsoft/applicationinsights-core-js@3.4.8":
+  version "3.4.8"
+  resolved "https://registry.yarnpkg.com/@microsoft/applicationinsights-core-js/-/applicationinsights-core-js-3.4.8.tgz#ee57e9dd78b9043a4a024d8cc6ebabe227d5162b"
+  integrity sha512-KHNBW44+1GfYPmouQQiZWgf2k7gWGuheSu99HbrAorTjmHQHPzt5OMZpz873fvxCLQArVKvUZUpH9HlBx1gmFQ==
+  dependencies:
+    "@microsoft/applicationinsights-shims" "3.0.1"
+    "@microsoft/dynamicproto-js" "^2.0.3"
+    "@nevware21/ts-async" ">= 0.5.5 < 0.6.0"
+    "@nevware21/ts-utils" ">= 0.14.0 < 2.x"
 
 "@microsoft/applicationinsights-dependencies-js@3.3.8":
   version "3.3.8"
@@ -267,6 +276,16 @@
     "@microsoft/applicationinsights-shims" "3.0.1"
     "@microsoft/dynamicproto-js" "^2.0.3"
     "@nevware21/ts-utils" ">= 0.11.8 < 2.x"
+
+"@microsoft/applicationinsights-properties-js@3.4.8":
+  version "3.4.8"
+  resolved "https://registry.yarnpkg.com/@microsoft/applicationinsights-properties-js/-/applicationinsights-properties-js-3.4.8.tgz#0e8733ad69ab5333cd07e363ccbe16cb6bd4353b"
+  integrity sha512-oauoSInm8tQFg6zORPZzei0+CVynIwe+ti5kZUX5VXjFArgV8BHYifq4fH+rDDKV99rsqzq3/+spWM8Ay+6Msg==
+  dependencies:
+    "@microsoft/applicationinsights-core-js" "3.4.8"
+    "@microsoft/applicationinsights-shims" "3.0.1"
+    "@microsoft/dynamicproto-js" "^2.0.3"
+    "@nevware21/ts-utils" ">= 0.14.0 < 2.x"
 
 "@microsoft/applicationinsights-shims@3.0.1":
   version "3.0.1"
@@ -293,11 +312,11 @@
     "@nevware21/ts-utils" ">= 0.11.8 < 2.x"
 
 "@microsoft/dynamicproto-js@^2.0.3":
-  version "2.0.3"
-  resolved "https://registry.yarnpkg.com/@microsoft/dynamicproto-js/-/dynamicproto-js-2.0.3.tgz#ae2b408061e3ff01a97078429fc768331e239256"
-  integrity sha512-JTWTU80rMy3mdxOjjpaiDQsTLZ6YSGGqsjURsY6AUQtIj0udlF/jYmhdLZu8693ZIC0T1IwYnFa0+QeiMnziBA==
+  version "2.0.5"
+  resolved "https://registry.yarnpkg.com/@microsoft/dynamicproto-js/-/dynamicproto-js-2.0.5.tgz#f4d08b0b06c570d69ead7cd2abaf414025084c67"
+  integrity sha512-V+Zr7PDKIEaItVwF/OyWQlKeugNRYg7KJJ+RhEIL2FMW6NlG8FN2l4XA9Z42hNtsjwJFlcUiF38pmM/AaXsF7g==
   dependencies:
-    "@nevware21/ts-utils" ">= 0.10.4 < 2.x"
+    "@nevware21/ts-utils" ">= 0.14.0 < 2.x"
 
 "@ministryofjustice/frontend@^1.8.0":
   version "1.8.1"
@@ -314,10 +333,22 @@
   dependencies:
     "@nevware21/ts-utils" ">= 0.11.6 < 2.x"
 
-"@nevware21/ts-utils@>= 0.10.4 < 2.x", "@nevware21/ts-utils@>= 0.11.6 < 2.x", "@nevware21/ts-utils@>= 0.11.8 < 2.x", "@nevware21/ts-utils@>= 0.9.4 < 2.x":
+"@nevware21/ts-async@>= 0.5.5 < 0.6.0":
+  version "0.5.5"
+  resolved "https://registry.yarnpkg.com/@nevware21/ts-async/-/ts-async-0.5.5.tgz#509648e3c3c3aa9ab613c00c71eee4fe9bd8a3c3"
+  integrity sha512-vwqaL05iJPjLeh5igPi8MeeAu10i+Aq7xko1fbo9F5Si6MnVN5505qaV7AhSdk5MCBJVT/UYMk3kgInNjDb4Ig==
+  dependencies:
+    "@nevware21/ts-utils" ">= 0.12.2 < 2.x"
+
+"@nevware21/ts-utils@>= 0.11.6 < 2.x", "@nevware21/ts-utils@>= 0.11.8 < 2.x":
   version "0.12.5"
   resolved "https://registry.yarnpkg.com/@nevware21/ts-utils/-/ts-utils-0.12.5.tgz#fe33c10d11ae8b724ccaaa31d2d0109d18601da6"
   integrity sha512-JPQZWPKQJjj7kAftdEZL0XDFfbMgXCGiUAZe0d7EhLC3QlXTlZdSckGqqRIQ2QNl0VTEZyZUvRBw6Ednw089Fw==
+
+"@nevware21/ts-utils@>= 0.12.2 < 2.x", "@nevware21/ts-utils@>= 0.14.0 < 2.x", "@nevware21/ts-utils@>= 0.9.4 < 2.x":
+  version "0.21.1"
+  resolved "https://registry.yarnpkg.com/@nevware21/ts-utils/-/ts-utils-0.21.1.tgz#b2c9747a2b23731826041804d239b784a2fd7962"
+  integrity sha512-9wy36KbPKQTWVhc2bk36IY6bESnCMvz9XprCcH3jRQ4UpuGn83zOe2tCUakJsbhwLOzdQ4KljrdzQELUcX1cMw==
 
 "@nodelib/fs.scandir@2.1.5":
   version "2.1.5"
